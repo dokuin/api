@@ -7,16 +7,16 @@
   resolved "https://registry.yarnpkg.com/@apollo/cache-control-types/-/cache-control-types-1.1.0.tgz#f5c1776c889e3f11b009f5312a8f3ff0a2682dc7"
   integrity sha512-XluQ6uZQXyhsVz+wIHhFU6m/aVWhq6CNKalROjDM3VPxcOhI5h771UKbw+hbO2VavExRroYfxuAxBVYCztNrHw==
 
-"@apollo/client@~4.3.8":
-  version "4.3.8"
-  resolved "https://registry.yarnpkg.com/@apollo/client/-/client-4.3.8.tgz#dd3795f9d49ebcd6f25f88ef98512c892bc04833"
-  integrity sha512-g04oCNYjbbjpecZmcUOE0fZLt3vMFwoZJ+o4iu0N3bDDhMR95/ZVzWL9v3mM7WDSPxI0++P2348yAbSWceLoZA==
+"@apollo/client@~4.3.11":
+  version "4.3.12"
+  resolved "https://registry.yarnpkg.com/@apollo/client/-/client-4.3.12.tgz#b07ba1f001c4096421c87ed5e99d7d4030000b4e"
+  integrity sha512-F8jASAE9F1J+5G89rq3Lsl/8wKOR1jgTxR8Hwryt9ns0FOIMyiNvx216FyQmwg9Ar0pCr267t5oKXGWK24SPnQ==
   dependencies:
     "@graphql-typed-document-node/core" "^3.1.1"
     "@wry/caches" "^1.0.0"
     "@wry/equality" "^0.5.6"
     "@wry/trie" "^0.5.0"
-    graphql-tag "^2.12.6"
+    graphql-tag "^2.13.0"
     optimism "^0.18.0"
     tslib "^2.3.0"
 
@@ -454,13 +454,30 @@
     "@graphql-tools/utils" "^13.2.3"
     tslib "^2.4.0"
 
-"@graphql-tools/schema@^11.0.0", "@graphql-tools/schema@^11.0.10":
+"@graphql-tools/merge@^10.0.11":
+  version "10.0.11"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/merge/-/merge-10.0.11.tgz#f72cf5d00368197d9faabf944ad9a99b9703af60"
+  integrity sha512-kJgLsZ1V+DqInl7FR6zi7gtOYfOyNwCFASuBKitfBXygLLpEicDSg2UzHojpsA5AC17I/jDiy07GCQptpjWLcg==
+  dependencies:
+    "@graphql-tools/utils" "^13.2.4"
+    tslib "^2.4.0"
+
+"@graphql-tools/schema@^11.0.0":
   version "11.0.10"
   resolved "https://registry.yarnpkg.com/@graphql-tools/schema/-/schema-11.0.10.tgz#bfb14e3cc17faa81b607da4549d07db82d2e90c2"
   integrity sha512-6jzkaird7rhFR9KDjUXFtGOuAGfOfcFdINCSp5X5AnodImEnC3CYj0+YauYBGmo6jW93lCuIxCKy8jDqzH/drg==
   dependencies:
     "@graphql-tools/merge" "^10.0.10"
     "@graphql-tools/utils" "^13.2.3"
+    tslib "^2.4.0"
+
+"@graphql-tools/schema@^11.0.11":
+  version "11.0.11"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/schema/-/schema-11.0.11.tgz#cd963afeb74a3cdf5c9517800f0d0791e1d002fd"
+  integrity sha512-UU+FdxyVWBYfvH01l6oQU3UjUhIqCtwbZEPVO1UThXpz/A9rSFpnORcmuLNEmWhS8diHW40uxlX76CALnHk5ug==
+  dependencies:
+    "@graphql-tools/merge" "^10.0.11"
+    "@graphql-tools/utils" "^13.2.4"
     tslib "^2.4.0"
 
 "@graphql-tools/utils@^13.2.3":
@@ -472,12 +489,16 @@
     "@whatwg-node/promise-helpers" "^2.0.2"
     tslib "^2.4.0"
 
-"@graphql-typed-document-node/core@^3.1.1":
-  version "3.2.0"
-  resolved "https://registry.yarnpkg.com/@graphql-typed-document-node/core/-/core-3.2.0.tgz#5f3d96ec6b2354ad6d8a28bf216a1d97b5426861"
-  integrity sha512-mB9oAsNCm9aM3/SOv4YtBMqZbYj10R7dkq8byBqxGY/ncFwhf2oQzMV+LCRlWoDSEBJ3COiR1yeDvMtsoOsuFQ==
+"@graphql-tools/utils@^13.2.4":
+  version "13.2.4"
+  resolved "https://registry.yarnpkg.com/@graphql-tools/utils/-/utils-13.2.4.tgz#5508df28d2f5eb88c330df4ea989e30dd662268b"
+  integrity sha512-O+9hvoRLZ3r+0TPxzFrjPzo2Qi8DD3i8czEJ6fkSod85rSC9y4n9tz3wkADo+KQRB2mhJdVeOOyU9s+lsat9cg==
+  dependencies:
+    "@graphql-typed-document-node/core" "^3.2.0"
+    "@whatwg-node/promise-helpers" "^2.0.2"
+    tslib "^2.4.0"
 
-"@graphql-typed-document-node/core@^3.2.0":
+"@graphql-typed-document-node/core@^3.1.1", "@graphql-typed-document-node/core@^3.2.0":
   version "3.3.0"
   resolved "https://registry.yarnpkg.com/@graphql-typed-document-node/core/-/core-3.3.0.tgz#7a782fdf15e79b1f94f015718286540d63b8e1dc"
   integrity sha512-crK4T0JUWj6LdSnXeSRgjXk3oJ36YfeTkJSDDjCv/K7n6gW9Nb+hzfzMaaJLuR3rQNduQQY8LywKILaK0UmWVQ==
@@ -2002,22 +2023,22 @@ graceful-fs@^4.2.11:
   resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.11.tgz#4183e4e8bf08bb6e05bbb2f7d2e0c8f712ca40e3"
   integrity sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==
 
-graphql-tag@^2.12.6:
-  version "2.12.7"
-  resolved "https://registry.yarnpkg.com/graphql-tag/-/graphql-tag-2.12.7.tgz#4c82de0af91679b1940f149819fc8351801ed130"
-  integrity sha512-xnE/NFzy+0eIesvAsREJZ284zTl/wYuBAvpsFSDhRGRdRHdnE90M21Q3xAWyYInb0J756c6x0pIQ62+vtvOs1Q==
+graphql-tag@^2.13.0:
+  version "2.13.0"
+  resolved "https://registry.yarnpkg.com/graphql-tag/-/graphql-tag-2.13.0.tgz#7f6c8646ae9585f12160ccff03da9238ae928f03"
+  integrity sha512-8M0RhYj4TYS3K5e1TfplDa5x4MEHf0/RbXYfG/Y9ltWtaMr6OxFaaAZoEV8sdUadaQMkV9ACEmmLSnxTA8DAPw==
   dependencies:
     tslib "^2.1.0"
 
 graphql-tools@^10.0.0:
-  version "10.0.10"
-  resolved "https://registry.yarnpkg.com/graphql-tools/-/graphql-tools-10.0.10.tgz#6e76dbf0e20661238e258a2f09b6e349bf88a2c7"
-  integrity sha512-ppoersNlqcW1nB3T9F7OjLyr7M0gNOzplAZC4aUZHKON2dbDTYXy/ImmDerHckadVElKqyRLS1GEQOCHO8AO6Q==
+  version "10.0.11"
+  resolved "https://registry.yarnpkg.com/graphql-tools/-/graphql-tools-10.0.11.tgz#b05edaca1fa416711159275afd7d9ce9c1998499"
+  integrity sha512-80q+pHv4sV3OUuOT73kXWCsvd6S7Vbsc47gGQjLJNdwTiPQqvxALJhaju/F1pG0cJumNj7OTkYPhpjM9DDw/Ww==
   dependencies:
-    "@graphql-tools/schema" "^11.0.10"
+    "@graphql-tools/schema" "^11.0.11"
     tslib "^2.4.0"
   optionalDependencies:
-    "@apollo/client" "~4.3.8"
+    "@apollo/client" "~4.3.11"
 
 graphql@^17.0.0:
   version "17.1.0"
